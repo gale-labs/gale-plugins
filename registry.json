@@ -152,6 +152,66 @@
           "sha256": "a7ab9c7d97b2484b5d539662a9f302679948c50988c1ec3ad1a3ac2f0df7101a"
         }
       ]
+    },
+    {
+      "id": "history-trim",
+      "name": "History Trim",
+      "kind": "middleware",
+      "version": "0.1.2",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/history-trim",
+      "summary": {
+        "en": "Trim duplicate messages and oversized tool results in older chat history.",
+        "zh": "精简较早历史里的重复消息和过长工具结果。"
+      },
+      "remote_files": [
+        {
+          "path": "history-trim.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/history-trim/history-trim.middleware.js",
+          "sha256": "88428f6361314b332245208346bab424139356513933803cfda3d03bd31576f8"
+        }
+      ]
+    },
+    {
+      "id": "required-array",
+      "name": "Required Array",
+      "kind": "middleware",
+      "version": "0.1.0",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/required-array",
+      "summary": {
+        "en": "Add missing required arrays to object schemas for tools.",
+        "zh": "补齐工具对象参数缺少的 required 数组。"
+      },
+      "remote_files": [
+        {
+          "path": "required-array.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/required-array/required-array.middleware.js",
+          "sha256": "660b7baef31504a9008b5da999d210f469f16104c7b376e096d2db7e9bd191ef"
+        }
+      ]
+    },
+    {
+      "id": "block-patterns",
+      "name": "Block Patterns",
+      "kind": "middleware",
+      "version": "0.1.1",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/block-patterns",
+      "summary": {
+        "en": "Reject requests that match configured words or patterns.",
+        "zh": "拦截命中指定关键词或正则规则的请求。"
+      },
+      "remote_files": [
+        {
+          "path": "block-patterns.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/block-patterns/block-patterns.middleware.js",
+          "sha256": "aef767f8aaedd3fcd60ab71ae730fa7ae9ca5d91a42edf86508b751ac67b5823"
+        }
+      ]
     }
   ]
 }
