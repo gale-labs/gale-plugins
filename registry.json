@@ -28,6 +28,19 @@
       }
     },
     {
+      "id": "zcode-coding-plan",
+      "name": "ZCode / GLM Coding Plan",
+      "kind": "provider",
+      "version": "0.1.0",
+      "source": "gale",
+      "official": true,
+      "url": "https://github.com/gale-labs/gale-plugins/tree/main/packages/zcode-coding-plan",
+      "summary": {
+        "en": "Connect a Z.ai or BigModel Coding Plan with its API key.",
+        "zh": "使用套餐 API Key 接入 Z.ai 或智谱 BigModel 编程套餐。"
+      }
+    },
+    {
       "id": "example-provider",
       "name": "Example Provider",
       "kind": "provider",
