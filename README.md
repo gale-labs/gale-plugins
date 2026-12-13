@@ -1,6 +1,6 @@
 # gale-plugins
 
-Official and curated community plugin registry for [Gale](https://github.com/gale-labs/gale).
+Official and curated community plugin registry for [Gale](https://github.com/gale-labs/gale). This repository is the source of truth for marketplace packages. Gale consumes the distribution index; it does not embed these packages or require this checkout to build.
 
 - **`main` branch**: `registry.json`, `packages/<id>/` (`gale.json` + `index.mjs`), `scripts/dist.mjs`, `scripts/tagged.mjs`, GitHub Actions.
 - **`dist` branch**: `index.json`, `registry.json`, `tagged.json`, `files/<id>/*` (mirrored byte-for-byte via jsDelivr: `https://cdn.jsdelivr.net/gh/gale-labs/gale-plugins@dist/index.json`).
@@ -18,14 +18,13 @@ Official and curated community plugin registry for [Gale](https://github.com/gal
    {
      "id": "my-plugin",
      "name": "My Plugin",
-     "entry": "index.mjs",
-     "hooks": ["beforeRequest"]
+     "entry": "index.mjs"
    }
    ```
 
    **`packages/my-plugin/index.mjs`**
    ```js
-   export function beforeRequest(body, context, state, options) {
+   export function onRequest(body, ctx) {
      return body;
    }
    ```
@@ -54,3 +53,7 @@ Official and curated community plugin registry for [Gale](https://github.com/gal
 1. Host your plugin (`gale.json` + `index.mjs`) in a public GitHub repository.
 2. Add the **`gale-plugin`** topic to your repository.
 3. `tagged.yml` refreshes `tagged.json` every 30 minutes so users can discover your plugin in Gale.
+
+## Local development
+
+Run `node scripts/dist.mjs .dist-out` to build the index and package files without publishing. To try a package before distribution, run `gale plugin add ./packages/<plugin-id>`, then reload the running Gale instance and enable the plugin after reviewing it.
