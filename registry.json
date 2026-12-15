@@ -2,6 +2,19 @@
   "version": 1,
   "plugins": [
     {
+      "id": "workbuddy-provider",
+      "name": "WorkBuddy AI",
+      "kind": "provider",
+      "version": "0.1.0",
+      "source": "gale",
+      "official": true,
+      "url": "https://github.com/gale-labs/gale-plugins/tree/main/packages/workbuddy-provider",
+      "summary": {
+        "en": "Connect WorkBuddy AI accounts, select models and view usage. Requires Gale with plugin management pages.",
+        "zh": "连接 WorkBuddy AI 国际版账号，选择模型并查看用量。需要支持插件管理页的 Gale。"
+      }
+    },
+    {
       "id": "codex-subscription",
       "name": "Codex Subscription",
       "kind": "provider",
