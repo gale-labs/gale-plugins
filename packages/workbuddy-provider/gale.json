@@ -1,0 +1,56 @@
+{
+  "entry": "index.mjs",
+  "enabled": false,
+  "options": {
+    "system_prompt": "You are a helpful assistant.",
+    "include_usage": true
+  },
+  "ui": {
+    "title": {
+      "en": "WorkBuddy",
+      "zh": "WorkBuddy"
+    },
+    "page": true,
+    "management": true,
+    "fields": [
+      {
+        "key": "system_prompt",
+        "type": "text",
+        "label": {
+          "en": "Direct API · fallback system prompt",
+          "zh": "直连 · 默认系统提示词"
+        }
+      },
+      {
+        "key": "include_usage",
+        "type": "boolean",
+        "label": {
+          "en": "Request final token usage",
+          "zh": "请求返回用量统计"
+        }
+      }
+    ]
+  },
+  "providers": [
+    {
+      "id": "workbuddy-ai",
+      "name": "WorkBuddy AI",
+      "base_url": "https://www.workbuddy.ai",
+      "supports_stream": true
+    }
+  ],
+  "login": {
+    "type": "oauth2_pkce",
+    "mode": "poll",
+    "state_url": "https://www.workbuddy.ai/v2/plugin/auth/state?platform=workbuddy-ai",
+    "token_url": "https://www.workbuddy.ai/v2/plugin/auth/token",
+    "account_url": "https://www.workbuddy.ai/v2/plugin/login/account",
+    "base_url": "https://www.workbuddy.ai",
+    "chat_path": "/v2/chat/completions",
+    "auth_extra": {
+      "version": "5.12.4"
+    },
+    "auth_session_id": "loginSessionId"
+  },
+  "models_path": "/v2/enterprises/personal/models"
+}

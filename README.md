@@ -1,5 +1,7 @@
 # gale-plugins
 
+[WorkBuddy AI setup and testing / WorkBuddy AI 配置与测试](docs/workbuddy-provider.md)
+
 Official and curated community plugin registry for [Gale](https://github.com/gale-labs/gale).
 
 - **`main` branch**: `registry.json`, `packages/<id>/` (`gale.json` + `index.mjs`), `scripts/dist.mjs`, `scripts/tagged.mjs`, GitHub Actions.
