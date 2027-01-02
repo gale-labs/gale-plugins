@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T15:22:03.762Z",
+  "generated_at": "2027-01-02T09:15:05.875Z",
   "packages": {
     "workbuddy-provider": {
       "id": "workbuddy-provider",
@@ -35,7 +35,7 @@
       "id": "codex-subscription",
       "name": "Codex Subscription",
       "kind": "provider",
-      "version": "0.7.0",
+      "version": "0.8.4",
       "source": "gale",
       "official": true,
       "url": "https://github.com/gale-labs/gale-plugins/tree/main/packages/codex-subscription",
@@ -54,9 +54,9 @@
         {
           "path": "index.mjs",
           "dist_path": "files/codex-subscription/index.mjs",
-          "sha256": "fb370fb88d2369a30bcda50bc8786edac0825a5ffa049deb198c4ef1ee9b2719",
-          "sha512": "sha512-vG1JGqwJcNOaxovC17xxddKqi3zl30CkPGYZDodbuqp4kCQWJs+JNqnLa7SihgXG4r0X5+6038bY8+U6Y4czhw==",
-          "bytes": 442
+          "sha256": "889690a6d470eef4fa0b044de2af288ddf417846bb71facc6f277aa540701213",
+          "sha512": "sha512-VhfYboosjZ+Qn4+p/NCiyH7ZoCwa/SLbo1QomHFN8WUQDAusdVrnDLKVvleLJtyVhIhKLA9emSWMyIjAnv79UA==",
+          "bytes": 436
         }
       ]
     },
@@ -64,7 +64,7 @@
       "id": "context-compactor",
       "name": "Context Compactor",
       "kind": "middleware",
-      "version": "0.7.0",
+      "version": "0.8.4",
       "source": "gale",
       "official": true,
       "url": "https://github.com/gale-labs/gale-plugins/tree/main/packages/context-compactor",
@@ -83,9 +83,38 @@
         {
           "path": "index.mjs",
           "dist_path": "files/context-compactor/index.mjs",
-          "sha256": "f0b09bfd38d796bd8fc5bd15ff69ac381db58c7b4de2cd6f901a2ed295d4c94f",
-          "sha512": "sha512-Dvx5JTUYO1nILdr/+jWnE7Sv5jFDdmfKSg4qT7rryCjlZuQTJwwbegpMQ3N1xJh07tMe2BQalxVz5SpzOF3sXQ==",
-          "bytes": 7680
+          "sha256": "784e88c8f3418a0c88cb1354bae88dec04c510ea96b97787de80f50c048f17ae",
+          "sha512": "sha512-VShDTgpNKFTkzXGmqKawMMVWHigIXhy9n38l0tmGQ/zDNCODLCA1Q/48Qf7+6kmomINcNjFfJp6IAjacr/iytg==",
+          "bytes": 7674
+        }
+      ]
+    },
+    "zcode-coding-plan": {
+      "id": "zcode-coding-plan",
+      "name": "ZCode / GLM Coding Plan",
+      "kind": "provider",
+      "version": "0.1.0",
+      "source": "gale",
+      "official": true,
+      "url": "https://github.com/gale-labs/gale-plugins/tree/main/packages/zcode-coding-plan",
+      "summary": {
+        "en": "Connect a Z.ai or BigModel Coding Plan with its API key.",
+        "zh": "使用套餐 API Key 接入 Z.ai 或智谱 BigModel 编程套餐。"
+      },
+      "files": [
+        {
+          "path": "gale.json",
+          "dist_path": "files/zcode-coding-plan/gale.json",
+          "sha256": "9598fbf9ce8aa3b8842cdcdb367c5ee8fd58335f8ea8f522e65c356c34cc5c16",
+          "sha512": "sha512-ryy7wpcNsPCB2WfDExwlo1u0UhoWfppjRQ4cBqstINqbwCJj68GSHNPySV9kNXu93ya42HcahzJgviBh34fmng==",
+          "bytes": 523
+        },
+        {
+          "path": "index.mjs",
+          "dist_path": "files/zcode-coding-plan/index.mjs",
+          "sha256": "4af0c2501b4ddf1d2265473fc570be848ed6fa70538859d51b6cba8a57d32f9c",
+          "sha512": "sha512-gPZjsaO2vH39kh3sqZsa1iU2es9eFfqjbuoCm/eIqFsG3EtHpqUw71723gEVM+d/cyPe6B8b9yczx2wzwkMZAQ==",
+          "bytes": 472
         }
       ]
     },
@@ -215,6 +244,66 @@
           "path": "param-override.middleware.js",
           "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/param-override/param-override.middleware.js",
           "sha256": "a7ab9c7d97b2484b5d539662a9f302679948c50988c1ec3ad1a3ac2f0df7101a"
+        }
+      ]
+    },
+    "history-trim": {
+      "id": "history-trim",
+      "name": "History Trim",
+      "kind": "middleware",
+      "version": "0.1.2",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/history-trim",
+      "summary": {
+        "en": "Trim duplicate messages and oversized tool results in older chat history.",
+        "zh": "精简较早历史里的重复消息和过长工具结果。"
+      },
+      "files": [
+        {
+          "path": "history-trim.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/history-trim/history-trim.middleware.js",
+          "sha256": "88428f6361314b332245208346bab424139356513933803cfda3d03bd31576f8"
+        }
+      ]
+    },
+    "required-array": {
+      "id": "required-array",
+      "name": "Required Array",
+      "kind": "middleware",
+      "version": "0.1.0",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/required-array",
+      "summary": {
+        "en": "Add missing required arrays to object schemas for tools.",
+        "zh": "补齐工具对象参数缺少的 required 数组。"
+      },
+      "files": [
+        {
+          "path": "required-array.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/required-array/required-array.middleware.js",
+          "sha256": "660b7baef31504a9008b5da999d210f469f16104c7b376e096d2db7e9bd191ef"
+        }
+      ]
+    },
+    "block-patterns": {
+      "id": "block-patterns",
+      "name": "Block Patterns",
+      "kind": "middleware",
+      "version": "0.1.1",
+      "source": "magpie-community",
+      "official": false,
+      "url": "https://github.com/magpie-community/plugins/tree/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/block-patterns",
+      "summary": {
+        "en": "Reject requests that match configured words or patterns.",
+        "zh": "拦截命中指定关键词或正则规则的请求。"
+      },
+      "files": [
+        {
+          "path": "block-patterns.middleware.js",
+          "url": "https://raw.githubusercontent.com/magpie-community/plugins/ab3b1942f080bf925964431931961f4b3ecdb7f0/packages/block-patterns/block-patterns.middleware.js",
+          "sha256": "aef767f8aaedd3fcd60ab71ae730fa7ae9ca5d91a42edf86508b751ac67b5823"
         }
       ]
     }

@@ -1,0 +1,20 @@
+{
+  "entry": "index.mjs",
+  "enabled": false,
+  "providers": [
+    {
+      "id": "zcode-zai",
+      "name": "ZCode / GLM Coding Plan (Z.ai)",
+      "base_url": "https://api.z.ai/api/coding/paas/v4",
+      "models": ["glm-5.4", "glm-5.3-flash"],
+      "supports_stream": true
+    },
+    {
+      "id": "zcode-bigmodel",
+      "name": "ZCode / GLM Coding Plan (BigModel)",
+      "base_url": "https://open.bigmodel.cn/api/coding/paas/v4",
+      "models": ["glm-5.4", "glm-5.3-flash"],
+      "supports_stream": true
+    }
+  ]
+}
